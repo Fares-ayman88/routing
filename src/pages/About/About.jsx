@@ -1,4 +1,4 @@
-﻿import { authors, siteInfo } from "../../data/siteData";
+﻿import { authors, siteInfo } from "../../Data/siteData";
 
 const stats = [
   { value: "+2مليون", label: "قارئ شهرياً" },
@@ -94,3 +94,4 @@ export default function About() {
     </div>
   );
 }
+

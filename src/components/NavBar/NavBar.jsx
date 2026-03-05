@@ -1,7 +1,7 @@
 ﻿import { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import logo from "../../assets/logo.png";
-import { siteInfo } from "../../data/siteData";
+import { siteInfo } from "../../Data/siteData";
 
 const navItems = [
   { name: "الرئيسية", path: "/" },
@@ -109,3 +109,4 @@ export default function NavBar() {
     </nav>
   );
 }
+

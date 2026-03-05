@@ -1,7 +1,7 @@
 ﻿import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import PostCard from "../../components/PostCard/PostCard";
-import { categories, posts } from "../../data/siteData";
+import { categories, posts } from "../../Data/siteData";
 import { normalizeArabicText } from "../../utils/formatters";
 
 const POSTS_PER_PAGE = 6;
@@ -196,3 +196,4 @@ export default function Blog() {
     </div>
   );
 }
+

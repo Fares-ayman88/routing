@@ -1,5 +1,5 @@
 ﻿import { Link } from "react-router-dom";
-import { categories, siteInfo } from "../../data/siteData";
+import { categories, siteInfo } from "../../Data/siteData";
 
 const quickLinks = [
   { name: "الرئيسية", path: "/" },
@@ -85,3 +85,4 @@ export default function Footer() {
     </footer>
   );
 }
+

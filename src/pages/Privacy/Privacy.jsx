@@ -1,5 +1,5 @@
 ﻿import { Link } from "react-router-dom";
-import { siteInfo } from "../../data/siteData";
+import { siteInfo } from "../../Data/siteData";
 
 const sections = [
   {
@@ -140,3 +140,4 @@ export default function Privacy() {
     </div>
   );
 }
+

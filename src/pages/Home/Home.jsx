@@ -1,6 +1,6 @@
 ﻿import { Link } from "react-router-dom";
 import PostCard from "../../components/PostCard/PostCard";
-import { categories, featuredPosts, latestPosts, siteInfo } from "../../data/siteData";
+import { categories, featuredPosts, latestPosts, siteInfo } from "../../Data/siteData";
 
 const stats = [
   { value: "+50", label: "مقالة" },
@@ -114,3 +114,4 @@ export default function Home() {
     </>
   );
 }
+

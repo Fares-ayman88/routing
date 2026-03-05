@@ -1,6 +1,6 @@
 ﻿import { Link, Navigate, useParams } from "react-router-dom";
 import PostCard from "../../components/PostCard/PostCard";
-import { posts } from "../../data/siteData";
+import { posts } from "../../Data/siteData";
 import { formatArabicDate } from "../../utils/formatters";
 
 export default function PostDetails() {
@@ -173,3 +173,4 @@ export default function PostDetails() {
     </article>
   );
 }
+
