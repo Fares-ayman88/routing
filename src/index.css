@@ -1,0 +1,209 @@
+﻿@import "tailwindcss";
+
+:root {
+  --color-primary: #f97316;
+  --color-primary-light: #fb923c;
+  --color-primary-dark: #ea580c;
+  --color-accent: #fbbf24;
+  --color-dark: #0a0a0a;
+  --color-dark-secondary: #111111;
+  --color-dark-tertiary: #1a1a1a;
+  --color-dark-card: #161616;
+  --color-border: #262626;
+  --color-border-light: #333333;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: "Tajawal", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--color-dark);
+    color: #ffffff;
+  }
+
+  body {
+    min-height: 100vh;
+    background: var(--color-dark);
+    color: #ffffff;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #333333;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #f97316;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 cursor-pointer;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white border transition-all duration-300 cursor-pointer;
+    background: transparent;
+    border-color: #333333;
+  }
+
+  .btn-secondary:hover {
+    color: #f97316;
+    background: rgba(249, 115, 22, 0.1);
+    border-color: #f97316;
+  }
+
+  .card {
+    @apply rounded-3xl overflow-hidden border transition-all duration-500;
+    background: #161616;
+    border-color: #262626;
+  }
+
+  .card:hover {
+    border-color: #333333;
+    transform: translateY(-4px);
+  }
+
+  .glass-card {
+    @apply rounded-3xl border;
+    background: rgba(22, 22, 22, 0.8);
+    backdrop-filter: blur(20px);
+    border-color: #262626;
+  }
+
+  .section-label {
+    @apply inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full text-sm font-medium;
+    color: #f97316;
+    background: rgba(249, 115, 22, 0.1);
+    border: 1px solid rgba(249, 115, 22, 0.3);
+  }
+
+  .section-label::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: #f97316;
+    animation: pulse 2s infinite;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #f97316, #fbbf24);
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  .tag {
+    @apply inline-flex items-center px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200;
+    color: #a3a3a3;
+    background: #1a1a1a;
+    border: 1px solid #262626;
+  }
+
+  .tag:hover {
+    color: #f97316;
+    border-color: #f97316;
+  }
+
+  .input-dark {
+    @apply w-full rounded-xl px-5 py-4 text-white transition-all duration-300 outline-none;
+    background: #161616;
+    border: 1px solid #262626;
+  }
+
+  .input-dark::placeholder {
+    color: #737373;
+  }
+
+  .input-dark:focus {
+    border-color: #f97316;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+  }
+
+  .prose-custom {
+    @apply space-y-6;
+  }
+
+  .prose-custom h2 {
+    @apply text-2xl md:text-3xl font-bold text-white mt-10 mb-4;
+  }
+
+  .prose-custom p {
+    @apply text-neutral-300 leading-relaxed text-lg;
+  }
+
+  .prose-custom ul {
+    @apply space-y-2;
+  }
+
+  .prose-custom li {
+    @apply text-neutral-300 leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
